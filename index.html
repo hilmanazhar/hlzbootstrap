@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hilaz test bootstrap</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        :root{
+            --brand:#3b82f6;
+            --muted:#858e9f;
+            --card-bg: rgba(255,255,255,0.03);
+        }
+        html,body{height:100%}
+        body{
+            font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+            background: linear-gradient(180deg,#0f172a 0%, #071028 50%);
+            color:#e6eef8;
+            -webkit-font-smoothing:antialiased;
+        }
+
+        /* Navbar */
+        .navbar-glass{
+            background: linear-gradient(90deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));
+            backdrop-filter: blur(6px);
+            border-bottom: 1px solid rgba(255,255,255,0.03);
+        }
+
+        /* Hero */
+        .hero{
+            background: linear-gradient(135deg, rgba(59,130,246,0.12), rgba(16,185,129,0.06));
+            border-radius: .8rem;
+            padding: 2rem;
+            box-shadow: 0 10px 30px rgba(2,6,23,0.6);
+            overflow: hidden;
+        }
+        .hero .lead{color: #dbeafe}
+
+        /* Cards */
+        .card-soft{
+            background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+            border: none;
+            border-radius: .75rem;
+            box-shadow: 0 8px 20px rgba(2,6,23,0.6);
+            transition: transform .18s ease, box-shadow .18s ease;
+        }
+        .card-soft:hover{ transform: translateY(-6px); box-shadow: 0 18px 36px rgba(2,6,23,0.7); }
+
+        /* Sidebar */
+        .list-group-item{
+            background: transparent;
+            color:#dbeafe;
+            border: none;
+            padding-left: 10;
+            padding-right: 0;
+        }
+        .list-group-item.active{
+            background: linear-gradient(90deg,var(--brand), rgba(16,185,129,0.6));
+            border-radius: 0.5rem;
+        }
+
+        /* Footer */
+        footer small{color:var(--muted)}
+        .muted{color:var(--muted)}
+        a.muted:hover{color:#fff}
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-glass py-3 mb-4">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-white" href="#">Hilaz</a>
+            <button class="navbar-toggler btn btn-outline-light" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMain">
+                <ul class="navbar-nav ms-auto me-3">
+                    <li class="nav-item"><a class="nav-link text-white" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="#">About</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="#">Contact</a></li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control form-control-sm me-2 bg-transparent text-white border-1" type="search" placeholder="Search" aria-label="Search">
+                    <button class="btn btn-sm btn-primary" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mb-5">
+        <!-- Hero -->
+        <section class="hero mb-4">
+            <div class="row align-items-center">
+                <div class="col-md-8">
+                    <h1 class="display-6 fw-bold mb-2">Test Bootstrap Pemrograman Web</h1>
+                    <p class="lead mb-3">Pada pertemuan kali ini, kita akan belajar menggunakan bootstrap di HTML. Bootstrap sendiri memiliki banyak fungsi, mari kita cari tahu lebih lanjut agar lebih memahami nya</p>
+                    <div>
+                        <a href="#" class="btn btn-light btn-sm me-2">Get Started</a>
+                        <a href="#" class="btn btn-outline-light btn-sm">Learn More</a>
+                    </div>
+                </div>
+                <div class="col-md-4 text-md-end d-none d-md-block">
+                    <img src="https://getbootstrap.com/docs/5.3/assets/brand/bootstrap-logo-shadow@2x.png" alt="hero" class="img-fluid rounded" style="max-height:1000px; object-fit:cover;">
+                </div>
+            </div>
+        </section>
+
+        <div class="row g-4">
+            <!-- Sidebar -->
+            <aside class="col-lg-3">
+                <div class="card-soft p-3 mb-3">
+                    <div class="list-group">
+                        <a href="#" class="list-group-item active">Dashboard</a>
+                        <a href="#" class="list-group-item">Monitoring Tugas</a>
+                        <a href="#" class="list-group-item">Materi</a>
+                        <a href="#" class="list-group-item">Latihan</a>
+                        <a href="#" class="list-group-item">Help</a>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Main Content -->
+            <main class="col-lg-9">
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <div class="card card-soft h-100 p-3">
+                            <div class="d-flex align-items-start gap-3">
+                                <div class="flex-grow-1">
+                                    <h5 class="mb-1 text-white">Video belajar</h5>
+                                    <p class="muted small mb-2">tonton video pembelajaran tentang bootstrap.</p>
+                                    <a href="#" class="btn btn-sm btn-primary">Explore</a>
+                                </div>
+                                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiD9g9noP2n9obVqRTaU3FkLTpKCExsb0fXJJ5jofm5VpwoauQB4cMCKzF4fcwGHTa1c3THL1M9oiLEk7PVXmDr_o4qBbRPAAMWhUR63vdJo_vXVKxENJKk1DDLJ1uBhVHEewPCLXHyBphf/s400/boots.png" alt="" class="rounded" style="width:72px;height:72px;object-fit:cover;">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="card card-soft h-100 p-3">
+                            <div class="d-flex align-items-start gap-3">
+                                <div class="flex-grow-1">
+                                    <h5 class="mb-1 text-white">Latihan Bootstrap</h5>
+                                    <p class="muted small mb-2">belajar membuat layout sederhana dengan bootstrap</p>
+                                    <a href="#" class="btn btn-sm btn-success">Get Started</a>
+                                </div>
+                                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg5lF_GvmgnwTHVHhAoDurBe4j1FT-OqpnkVn8Fp6GCXEZp9v5M7I2M2SuIRBmOQM-fsi7XfOBFomVuhV-QttwZArBL1tMZawJ9C6dVVUNsj2B6HZ1EBHc02-jCfKIKfT38k7qdi_3V5ZCj1eQRj9Qo52LVlyA-nSG7E_tebCuqSiYseZMb4i9ven3Twvje/w407-h183/boot1b.png" alt="" class="rounded" style="width:72px;height:72px;object-fit:cover;">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card card-soft mt-4 p-4">
+                    <h5 class="mb-3 text-white">Sekilas tentang Bootstrap</h5>
+                    <p class="muted">
+                        Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+                        Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+                        Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium.
+                    </p>
+                    <div class="mt-3">
+                        <a href="#" class="btn btn-sm btn-outline-light">Read More</a>
+                    </div>
+                </div>
+
+            </main>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="py-4">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div>
+                <h6 class="mb-0">Hilaz</h6>
+                <small>© 2025 Pweb B. All rights reserved.</small>
+            </div>
+            <div>
+                <a href="#" class="me-3 muted text-decoration-none">Privacy</a>
+                <a href="#" class="me-3 muted text-decoration-none">Terms</a>
+                <a href="#" class="muted text-decoration-none">Support</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
